@@ -1,5 +1,5 @@
-from django.contrib import admin
+from django.db import models
 
-from .models import Car,CarAdmin
+from.models import Car, CarAdmin
 
 admin.site.register(Car, CarAdmin)
